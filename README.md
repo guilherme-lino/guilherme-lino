@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi! I'm Guilherme Lino 👋
 
-<!--
-**guilherme-lino/guilherme-lino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at PUC Minas, Brazil.
 
-Here are some ideas to get you started:
+I'm interested in **Data, Artificial Intelligence and Software Development**. I enjoy learning new technologies and building projects to improve my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Tools
+
+- **Languages:** Java, C, C++, JavaScript
+- **Database:** SQL
+- **Tools:** Git, GitHub, Linux
+
+### 🚀 Featured Projects
+
+- **Hub de Estudos:** Academic group project focused on a platform for organizing studies.
+- **DIW:** Projects and exercises developed during my Web Interface Development course.
+
+### 📚 Currently Learning
+
+- Software Development
+- Database Management
+- Data and Artificial Intelligence
+
+### 📫 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/guilherme-lino-200859417/)
+- [GitHub](https://github.com/guilherme-lino)
