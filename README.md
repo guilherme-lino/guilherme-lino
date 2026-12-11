@@ -10,18 +10,20 @@ I'm interested in **Data, Artificial Intelligence and Software Development**. I 
 - **Database:** SQL
 - **Tools:** Git, GitHub, Linux
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-#### Hub de Estudos — Academic Group Project
+### 🎮 Pokémon Catalog
+A personal web development project focused on building an interactive Pokémon catalog.
 
-A collaborative academic project developed at PUC Minas, focused on centralizing academic resources and helping students organize their studies.
+- **Repository:** [catalogo-pokemon](https://github.com/guilherme-lino/catalogo-pokemon)
 
-**Technologies:** HTML, CSS, JavaScript, Bootstrap 5, Node.js and JSON Server.
+### 📚 Hub de Estudos
+An academic group project developed at PUC Minas. A web platform designed to centralize academic resources and help students organize their studies.
 
-**My contribution:** Developed the polls module, implementing poll creation, voting, duplicate vote prevention and results visualization.
+**My contribution:** Developed the polls module, including poll creation, voting, duplicate vote prevention, and results visualization.
 
-- [Live Application](https://hub-de-estudos-d8m6.onrender.com/)
-- [Source Code](https://github.com/ICEI-PUC-Minas-CC-TI/pmg-cc-2026-2-ti2-6168100-pmg-cc-2026-2-ti2-6168100-group-7)
+- **Repository:** [hub-de-estudos-portfolio](https://github.com/guilherme-lino/hub-de-estudos-portfolio)
+- **Live Application:** [Hub de Estudos](https://hub-de-estudos-d8m6.onrender.com/)
 
 ### 📚 Currently Learning
 
