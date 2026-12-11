@@ -12,8 +12,16 @@ I'm interested in **Data, Artificial Intelligence and Software Development**. I 
 
 ### 🚀 Featured Projects
 
-- **Hub de Estudos:** Academic group project focused on a platform for organizing studies.
-- **DIW:** Projects and exercises developed during my Web Interface Development course.
+#### Hub de Estudos — Academic Group Project
+
+A collaborative academic project developed at PUC Minas, focused on centralizing academic resources and helping students organize their studies.
+
+**Technologies:** HTML, CSS, JavaScript, Bootstrap 5, Node.js and JSON Server.
+
+**My contribution:** Developed the polls module, implementing poll creation, voting, duplicate vote prevention and results visualization.
+
+- [Live Application](https://hub-de-estudos-d8m6.onrender.com/)
+- [Source Code](https://github.com/ICEI-PUC-Minas-CC-TI/pmg-cc-2026-2-ti2-6168100-pmg-cc-2026-2-ti2-6168100-group-7)
 
 ### 📚 Currently Learning
 
